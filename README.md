@@ -6,6 +6,7 @@
 
 ```text
 model/                       原版物理模型XML、控制配置、许可与来源记录
+third_party/ProtoMotions/     官方v3.3 Git Submodule，源码不修改
 data/raw/                    原始动画GLB和源骨架，直接平铺、只读
 data/rigs/                   从XML生成的skeleton.json和skeleton.hpp
 data/interim/                候选动作.npz及同名.json，直接平铺
@@ -14,9 +15,14 @@ configs/training/            训练配置预留
 tools/                       数据准备工具
 tests/                       回归测试
 docs/                        文档目录
+.venv/                       根目录唯一uv环境，不提交
+pyproject.toml / uv.lock      Python依赖及锁文件
+flake.nix / flake.lock        NixOS系统依赖及锁文件
 ```
 
 `model/control.py` 是原版控制配置快照，不是独立入口。`model/provenance.json` 保存上游提交、原始路径和文件指纹，固定提交为 `13de0cccd06f53ce5c9cf9ec7d1932c7da73610f`。目录名不绑定框架名称或模型版本。
+
+环境安装和验证步骤见 [docs/environment.md](docs/environment.md)。运行前进入 `nix develop`，再使用 `uv run --locked`，无需手动激活虚拟环境。
 
 ## 数据流程
 
@@ -39,11 +45,10 @@ python3 tools/amp_pipeline.py generate \
 blender -b --python-exit-code 1 --python tools/prepare_motion.py -- \
   data/raw/CLIP.glb data/interim/CLIP.npz
 
-# 需要配置好固定版本的框架环境，尚未完成此步骤的执行验证
-PYTHONPATH=/path/to/framework-checkout python tools/export_motion.py \
+uv run --locked python tools/export_motion.py \
   data/interim/CLIP.npz data/interim/CLIP.motion
 
-python3 -m unittest discover -s tests -v
+uv run --locked python -m unittest discover -s tests -v
 blender -b --python-exit-code 1 --python tests/validate_motion.py
 ```
 
@@ -53,7 +58,7 @@ blender -b --python-exit-code 1 --python tests/validate_motion.py
 
 ## 当前状态
 
-已有原版骨架和单片候选。`.motion`导出接口已实现，但尚未在torch/dm_control/mujoco及完整框架环境中执行回归。关节限位、接触、运动库加载、回放与短时训练未全部通过，暂无已验收训练动作。
+根目录uv环境已安装，官方v3.3源码可编辑导入、Newton/MuJoCo导入、PyTorch CUDA计算、Warp GPU初始化及10项本地测试均通过。单片38帧 `.motion` 已导出并重载验证，36DoF范围检查无超界。接触、运动库回放与短时训练尚未验收，暂无已验收训练动作。
 
 原始动作分类、批处理和足球专项任务仍待完成；先验证纯人体运动跟踪。已删除的参考仓库和历史实验目录不属于运行或测试依赖，不会自动恢复。
 

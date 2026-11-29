@@ -1,0 +1,3 @@
+[submodule "third_party/ProtoMotions"]
+	path = third_party/ProtoMotions
+	url = https://github.com/NVlabs/ProtoMotions.git
