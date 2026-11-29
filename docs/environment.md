@@ -4,7 +4,8 @@
 
 - Nix Flake：Python 3.11、uv、编译工具和NixOS运行库。
 - `third_party/ProtoMotions`：官方Git Submodule，固定v3.3提交 `13de0cccd06f53ce5c9cf9ec7d1932c7da73610f`，不修改上游源码。
-- 根目录`pyproject.toml`与`uv.lock`：Python依赖。
+- 根目录`pyproject.toml`：自身直接依赖torch/numpy和框架入口；`uv.lock`：锁定完整依赖树。
+- 物理库版本只采用上游pyproject的newton extra；当前不导入requirements_newton.txt，也不额外同步其中的约束。
 - 根目录`.venv`：唯一Python环境，不在子模块中创建环境。
 
 ## 首次安装
@@ -16,6 +17,7 @@ git -C third_party/ProtoMotions lfs install --local
 git -C third_party/ProtoMotions lfs pull
 nix develop
 uv sync --locked
+uv pip check --python .venv/bin/python
 ```
 
 `flake.nix`和`flake.lock`尚未加入Git时，可用`nix develop path:.`；正常跟踪后使用`nix develop`，避免把整个工作目录作为Nix源复制。
@@ -56,6 +58,17 @@ uv run --project ../.. --locked python protomotions/train_agent.py --simulator n
 
 ## 升级
 
-切换新的官方tag/commit后，在根目录重新执行`uv add -r third_party/ProtoMotions/requirements_newton.txt`和`uv sync`，检查模型接口、锁文件与测试。官方requirements导入到根项目的约束不会随子模块自动改变。
+切换新的官方tag/commit后，在根目录执行（进入Nix shell后，兼容Nushell）：
+
+```sh
+uv lock
+uv sync --locked
+uv pip check --python .venv/bin/python
+uv run --locked python -m unittest discover -s tests -v
+```
+
+只通过可编辑依赖的包元数据解析新版本，不再导入或同步requirements_newton.txt。检查uv.lock差异并重跑GPU、导出和训练入口检查。
+
+UV_PYTHON指向Nix解释器，裸`uv pip check`可能检查到系统环境，因此显式指定根.venv。实际策略训练尚未执行。
 
 提交`.gitmodules`、子模块指针、`pyproject.toml`、`uv.lock`、`flake.nix`、`flake.lock`；不要提交`.venv`、日志或checkpoints。

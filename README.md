@@ -58,7 +58,7 @@ blender -b --python-exit-code 1 --python tests/validate_motion.py
 
 ## 当前状态
 
-根目录uv环境已安装，官方v3.3源码可编辑导入、Newton/MuJoCo导入、PyTorch CUDA计算、Warp GPU初始化及10项本地测试均通过。单片38帧 `.motion` 已导出并重载验证，36DoF范围检查无超界。接触、运动库回放与短时训练尚未验收，暂无已验收训练动作。
+根目录uv环境已安装，官方v3.3源码可编辑导入、Newton/MuJoCo导入、PyTorch CUDA计算、Warp GPU初始化及10项本地测试均通过。根项目只声明torch、numpy及protomotions[newton]，不导入额外requirements。单片38帧 `.motion` 已导出并重载验证，36DoF范围检查无超界。接触、运动库回放与短时训练尚未验收，暂无已验收训练动作。
 
 原始动作分类、批处理和足球专项任务仍待完成；先验证纯人体运动跟踪。已删除的参考仓库和历史实验目录不属于运行或测试依赖，不会自动恢复。
 
