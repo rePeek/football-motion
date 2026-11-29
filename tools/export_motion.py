@@ -21,7 +21,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('source')
     p.add_argument('output')
-    p.add_argument('--xml', default='model/amp_humanoid.xml')
+    p.add_argument('--xml', default='third_party/ProtoMotions/protomotions/data/assets/mjcf/amp_humanoid.xml')
     a = p.parse_args()
     out = Path(a.output)
     report_path = out.with_suffix('.motion.json')

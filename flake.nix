@@ -37,6 +37,13 @@
               libxrandr
               libxi
               libxcursor
+              # Loaded dynamically by Pyglet's X11 viewer and GLFW's Wayland backend.
+              libxrender
+              libxfixes
+              libxinerama
+              libxxf86vm
+              wayland
+              libxkbcommon
             ]) + ":/run/opengl-driver/lib";
 
             UV_PYTHON = "${pkgs.python311}/bin/python3.11";

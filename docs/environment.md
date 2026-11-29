@@ -54,7 +54,11 @@ uv run --project ../.. --locked python protomotions/train_agent.py --simulator n
 - LFS拉取完成（0个未物化指针）；子模块工作区干净。
 - 10项项目单元测试、官方训练入口带完整参数的--help通过，子模块内没有.venv。
 - 单片.motion保存/重载通过，关节范围超界样本0；接触、回放和实际训练仍未验收。
-- dm-control导入可出现缺少Wayland客户端库的GLFW警告，未阻塞当前无窗口导出；图形窗口尚未验证。
+- Nix图形运行库已补齐XRender、XFixes、Xinerama、Xxf86vm、Wayland和xkbcommon；已在本机桌面验证Pyglet GL导入、Newton ViewerGL创建与关闭。动作回放和训练效果仍需另行验收。
+
+### 图形窗口动态库错误
+
+若旧shell出现`XRenderFindVisualFormat`或`Failed to load libwayland-client`，退出旧Nix shell并重新运行`nix develop`，再执行原可视化命令。仅运行`uv sync`不会刷新系统库搜索路径；无需重装Python包或修改动作文件。
 
 ## 升级
 

@@ -5,7 +5,6 @@
 ## 当前目录
 
 ```text
-model/                       原版物理模型XML、控制配置、许可与来源记录
 third_party/ProtoMotions/     官方v3.3 Git Submodule，源码不修改
 data/raw/                    原始动画GLB和源骨架，直接平铺、只读
 data/rigs/                   从XML生成的skeleton.json和skeleton.hpp
@@ -20,7 +19,7 @@ pyproject.toml / uv.lock      Python依赖及锁文件
 flake.nix / flake.lock        NixOS系统依赖及锁文件
 ```
 
-`model/control.py` 是原版控制配置快照，不是独立入口。`model/provenance.json` 保存上游提交、原始路径和文件指纹，固定提交为 `13de0cccd06f53ce5c9cf9ec7d1932c7da73610f`。目录名不绑定框架名称或模型版本。
+人体定义直接读取 `third_party/ProtoMotions/protomotions/data/assets/mjcf/amp_humanoid.xml`，控制配置使用上游 `protomotions/robot_configs/amp.py`。Git Submodule固定版本，项目不再复制维护模型定义。`data/rigs/` 只保存XML派生结果，测试会校验它与当前上游XML一致。
 
 环境安装和验证步骤见 [docs/environment.md](docs/environment.md)。运行前进入 `nix develop`，再使用 `uv run --locked`，无需手动激活虚拟环境。
 
@@ -40,7 +39,8 @@ flake.nix / flake.lock        NixOS系统依赖及锁文件
 ```sh
 # 骨架结果已位于data/rigs，复现时选择新的空输出目录
 python3 tools/amp_pipeline.py generate \
-  --xml model/amp_humanoid.xml --output /tmp/football-motion-rig-check
+  --xml third_party/ProtoMotions/protomotions/data/assets/mjcf/amp_humanoid.xml \
+  --output /tmp/football-motion-rig-check
 
 blender -b --python-exit-code 1 --python tools/prepare_motion.py -- \
   data/raw/CLIP.glb data/interim/CLIP.npz
@@ -54,7 +54,7 @@ blender -b --python-exit-code 1 --python tests/validate_motion.py
 
 `.motion`导出报告为 `CLIP.motion.json`，不覆盖候选动作的 `CLIP.json`。
 
-重新提取原版模型：`python3 tools/import_robot.py --checkout /path/to/framework-checkout --output NEW_EMPTY_DIRECTORY`。
+模型及第三方资产许可见Submodule中的 `LICENSE.md` 和 `legal/`，不再在根项目复制。
 
 ## 当前状态
 

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('amp', ROOT / 'tools/amp_pipeline.py')
 amp = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(amp)
-XML = ROOT / 'model/amp_humanoid.xml'
+XML = ROOT / 'third_party/ProtoMotions/protomotions/data/assets/mjcf/amp_humanoid.xml'
 
 
 class PipelineTests(unittest.TestCase):

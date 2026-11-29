@@ -12,7 +12,7 @@ spec.loader.exec_module(amp)
 
 class NativeAMPTests(unittest.TestCase):
     def test_native_asset(self):
-        xml = ROOT / 'model/amp_humanoid.xml'
+        xml = ROOT / 'third_party/ProtoMotions/protomotions/data/assets/mjcf/amp_humanoid.xml'
         native = amp.skeleton_from_xml(xml)
         stored = json.loads((ROOT / 'data/rigs/skeleton.json').read_text())
         self.assertEqual(native, stored)
