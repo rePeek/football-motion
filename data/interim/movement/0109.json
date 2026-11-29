@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/0109_autogen_v1_b-44_v1_b-44_a-45.glb",
+  "sha256": "6904a11144dc9398c4374c1e064e47e336ac8523196f497d54632a5700dffaf6",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 109
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "925a1df3f1883266d47eeb7e795b646f339fb95a4b565716db1d62832949e99f",
+  "original_npz_sha256": "9544e6761a31558e21b8f49b783ad0d3ee05447e0c3f1212d28bfc7fc738fea8",
+  "root_translation_sha256": "e1190e79942728e1af761ffbac2f31594ebf6a9f0a402981af959abe0227473f",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "0109_auto_repair.npz",
+    "historical_selected_npz_sha256": "925a1df3f1883266d47eeb7e795b646f339fb95a4b565716db1d62832949e99f",
+    "details": {
+      "source": "data/interim/0109.npz",
+      "sha256": "9544e6761a31558e21b8f49b783ad0d3ee05447e0c3f1212d28bfc7fc738fea8",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 25,
+      "steps": 600,
+      "max_hinge_step_before_deg": 7.8752593994140625,
+      "max_hinge_step_after_deg": 7.987199306488037,
+      "max_hinge_speed_after_rad_s": 13.856678009033203,
+      "max_local_pose_change_deg": 3.178370237350464,
+      "mean_local_pose_change_deg": 0.04471873492002487,
+      "max_foot_origin_change_m": 0.001433800207450986,
+      "joint_limit_samples": 0,
+      "objective": 0.0895100086927414,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "user_confirmed_autogen"
+}

@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/0662_autogen_v2_b0_v2_b0_a45__mirror.glb",
+  "sha256": "1b768dc96e7e7de0f282fddd7de297b508d094c0f92f9e6c9b5b4c5f4aab7b7e",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 662
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "5a85746c2e798543a335d525555e49a02c5f99ed6aa66aeb010a09c6d3359208",
+  "original_npz_sha256": "5a85746c2e798543a335d525555e49a02c5f99ed6aa66aeb010a09c6d3359208",
+  "root_translation_sha256": "1e55cd21d7dd90e2b758d8a21631d812def4c21cfdb5b455a902e4ba73daa6bf",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "0662.npz",
+    "historical_selected_npz_sha256": "5a85746c2e798543a335d525555e49a02c5f99ed6aa66aeb010a09c6d3359208",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "user_confirmed_autogen",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/0662.npz",
+    "body": "left_lower_arm",
+    "frame": 6,
+    "lower_bound_deg": 5.71692190438766,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

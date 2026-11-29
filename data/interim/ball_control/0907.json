@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/0907_home_asen_workspace_soccerSim-core_data_media_animations_ballcontrol_idle_090_accel_far.anim_mirror.glb",
+  "sha256": "c86b77f765eeeeedcff9a57abd44f65f32aa00a1db929f23d639a71b918e05ab",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 907
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 50,
+  "fps": 99.99999805372592,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "78f345a3c4539a44d00d943d8d8ad3d9302cb1ce2ad3f92b5a583d350608b76b",
+  "original_npz_sha256": "c3fe3e922243e3d77efa9456e6a51012797caa47c2170af2314b2aa455169b9b",
+  "root_translation_sha256": "6751bb012e403835f241541a08c27f89c830533bef5e465df3750b1c0ddcc817",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "0907_auto_repair.npz",
+    "historical_selected_npz_sha256": "78f345a3c4539a44d00d943d8d8ad3d9302cb1ce2ad3f92b5a583d350608b76b",
+    "details": {
+      "source": "data/interim/0907.npz",
+      "sha256": "c3fe3e922243e3d77efa9456e6a51012797caa47c2170af2314b2aa455169b9b",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 50,
+      "steps": 600,
+      "max_hinge_step_before_deg": 10.597238540649414,
+      "max_hinge_step_after_deg": 10.24277114868164,
+      "max_hinge_speed_after_rad_s": 17.76874351501465,
+      "max_local_pose_change_deg": 3.225316286087036,
+      "mean_local_pose_change_deg": 0.047205254435539246,
+      "max_foot_origin_change_m": 0.00040939293103292584,
+      "joint_limit_samples": 0,
+      "objective": 0.08059702068567276,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Ball Control",
+  "category_source": "filename_hint_unverified"
+}

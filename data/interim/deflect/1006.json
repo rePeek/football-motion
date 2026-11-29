@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/1006_home_asen_workspace_soccerSim-core_data_media_animations_deflect_idle_090_trunk_deflect_far.anim.glb",
+  "sha256": "b400ac2396a631c539780e729fbf4668495315a1261b45843b30997d8205820b",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1006
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 81,
+  "fps": 99.99999850988391,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "3a97b4a881d0d44e783d13326534085e7c9657210d0939c915be02a4acb45493",
+  "original_npz_sha256": "3a97b4a881d0d44e783d13326534085e7c9657210d0939c915be02a4acb45493",
+  "root_translation_sha256": "d22462358215e0406811ca09aba75eed64ebed94ae43a2564ebbe5e95d3ba892",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "1006.npz",
+    "historical_selected_npz_sha256": "3a97b4a881d0d44e783d13326534085e7c9657210d0939c915be02a4acb45493",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Deflect",
+  "category_source": "filename_hint_unverified",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/1006.npz",
+    "body": "right_foot",
+    "frame": 25,
+    "lower_bound_deg": 5.492907355670112,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

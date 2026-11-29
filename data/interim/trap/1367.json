@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1367_home_asen_workspace_soccerSim-core_data_media_animations_trap_walk_000_D000_IB000_decel_decel.anim_mirror.glb",
+  "sha256": "e4b9cbeeea6023e1842517f096d573d9f342be58e47b6fa278f3d9f49911ba27",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1367
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 47,
+  "fps": 99.99999818594563,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "d8a0cf55286fe82da2edde961fcaede330666d18fc81b8d5972c1d062f8b83e8",
+  "original_npz_sha256": "a412514c37c66d886fb8e321fdf8339d8e2d2e5abee70adf3583a0131be86c7c",
+  "root_translation_sha256": "cf96febba4f12f589cef3de53cda852526baa415a8856bf15d3a6e623f34dc8c",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1367_auto_repair.npz",
+    "historical_selected_npz_sha256": "d8a0cf55286fe82da2edde961fcaede330666d18fc81b8d5972c1d062f8b83e8",
+    "details": {
+      "source": "data/interim/1367.npz",
+      "sha256": "a412514c37c66d886fb8e321fdf8339d8e2d2e5abee70adf3583a0131be86c7c",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 47,
+      "steps": 600,
+      "max_hinge_step_before_deg": 55.598182678222656,
+      "max_hinge_step_after_deg": 8.821148872375488,
+      "max_hinge_speed_after_rad_s": 15.331827163696289,
+      "max_local_pose_change_deg": 0.6983517408370972,
+      "mean_local_pose_change_deg": 0.02505706436932087,
+      "max_foot_origin_change_m": 0.0002640361781232059,
+      "joint_limit_samples": 0,
+      "objective": 0.042824357748031616,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Trap",
+  "category_source": "filename_hint_unverified"
+}

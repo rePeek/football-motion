@@ -1,0 +1,34 @@
+{
+  "source": "data/raw/1419_home_asen_workspace_soccerSim-core_data_media_animations_trip_trip_t1_idle_000_protectside.anim_mirror.glb",
+  "sha256": "9ca84f6c7ab976bda7f0d947df3355c692061833f6327182afd6613b5c654fa7",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1419
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 36,
+  "fps": 100.00000170298988,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "2ec71b39b1479bc0dbe3f5dd43fa5f10ce6743372d1707acf413adf8312625be",
+  "original_npz_sha256": "2ec71b39b1479bc0dbe3f5dd43fa5f10ce6743372d1707acf413adf8312625be",
+  "root_translation_sha256": "be70dfcf4de01e3ac6d4b9aaa0f1a3a0711c3b014440e125a27bd3ae09af3bd1",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "1419.npz",
+    "historical_selected_npz_sha256": "2ec71b39b1479bc0dbe3f5dd43fa5f10ce6743372d1707acf413adf8312625be",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Trip / Recovery",
+  "category_source": "filename_hint_unverified"
+}

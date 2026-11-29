@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1309_home_asen_workspace_soccerSim-core_data_media_animations_shot_walk_010_short.anim_mirror.glb",
+  "sha256": "ec9276f81ccbd696748e0981824fdcc4cdfe92db9be87ea7add88ee50ce13a80",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1309
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 57,
+  "fps": 99.99999957425254,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "9ec590f573b14fdac6c0174d957465aaed516f8eec655e10dcb476a1d128bd4f",
+  "original_npz_sha256": "bcd18e8397cbc64a417d8103a83d028024841149a1606d23d720c9947d89c577",
+  "root_translation_sha256": "6dfe92f2d149fc100dc1b03027fd5e319098e5e97f01151c38349a933992e728",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1309_auto_repair.npz",
+    "historical_selected_npz_sha256": "9ec590f573b14fdac6c0174d957465aaed516f8eec655e10dcb476a1d128bd4f",
+    "details": {
+      "source": "data/interim/1309.npz",
+      "sha256": "bcd18e8397cbc64a417d8103a83d028024841149a1606d23d720c9947d89c577",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 57,
+      "steps": 600,
+      "max_hinge_step_before_deg": 7.586886405944824,
+      "max_hinge_step_after_deg": 7.030249118804932,
+      "max_hinge_speed_after_rad_s": 12.0034818649292,
+      "max_local_pose_change_deg": 4.882585525512695,
+      "mean_local_pose_change_deg": 0.07240431755781174,
+      "max_foot_origin_change_m": 0.0012064772890880704,
+      "joint_limit_samples": 0,
+      "objective": 0.1453670859336853,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Shot",
+  "category_source": "filename_hint_unverified"
+}

@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/1189_home_asen_workspace_soccerSim-core_data_media_animations_movement_special_dribble_angled_special_D135_to_D000_holdball.a.glb",
+  "sha256": "44b6bbb8c6ce0f6dfc1e587484011526b1b2d4b54ebbba44c56f1c2921450fc0",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1189
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 35,
+  "fps": 99.99999894815333,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "c3793e629ac8740abe1a3d076fadab86ab4f754b0e0f3d667ea7224eed59bde5",
+  "original_npz_sha256": "c3793e629ac8740abe1a3d076fadab86ab4f754b0e0f3d667ea7224eed59bde5",
+  "root_translation_sha256": "00e3c631bece62a5029aaeef19230d50f380a1e5cc65094878fe695aa18ba5f6",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "1189.npz",
+    "historical_selected_npz_sha256": "c3793e629ac8740abe1a3d076fadab86ab4f754b0e0f3d667ea7224eed59bde5",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "filename_hint_unverified",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/1189.npz",
+    "body": "left_thigh",
+    "frame": 17,
+    "lower_bound_deg": 18.549248464576248,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

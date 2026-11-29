@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/1358_home_asen_workspace_soccerSim-core_data_media_animations_trap_sprint_highballs_000_chest.anim.glb",
+  "sha256": "4eb7ea7113151881e5ce8ac7caf1fc66b74285f17fe49677347d3bc03fd13297",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1358
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 56,
+  "fps": 99.99999783255842,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "619a336d294d0c8354193b133b69f74868784b062f221bb79ec2e32172226a78",
+  "original_npz_sha256": "619a336d294d0c8354193b133b69f74868784b062f221bb79ec2e32172226a78",
+  "root_translation_sha256": "2625c1b832962501a945edc318f2b32a60822fbf6b021e9c05911ad7a6a75caa",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "1358.npz",
+    "historical_selected_npz_sha256": "619a336d294d0c8354193b133b69f74868784b062f221bb79ec2e32172226a78",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Trap",
+  "category_source": "filename_hint_unverified",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/1358.npz",
+    "body": "right_lower_arm",
+    "frame": 18,
+    "lower_bound_deg": 7.966438902275336,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

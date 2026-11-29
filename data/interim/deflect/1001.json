@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1001_home_asen_workspace_soccerSim-core_data_media_animations_deflect_idle_090_high_deflect_far.anim_mirror.glb",
+  "sha256": "d153e5dbf052652b2969a7d20e3498e9fd5e92043ed751441e208f75e2b6a7cf",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1001
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 84,
+  "fps": 100.00000201075915,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "b5dac9aa776569d89ea6af94c978ff88e896104dcc194299a0a44f9370e0f365",
+  "original_npz_sha256": "76c78ead48a405a4ffd0427744c4d740020da54e644f9285b446371564f02bb4",
+  "root_translation_sha256": "907aedede9b65fbf3b787a4dc6da629ba1dc8d96d197de2e3462e91015f889d7",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1001_auto_repair.npz",
+    "historical_selected_npz_sha256": "b5dac9aa776569d89ea6af94c978ff88e896104dcc194299a0a44f9370e0f365",
+    "details": {
+      "source": "data/interim/1001.npz",
+      "sha256": "76c78ead48a405a4ffd0427744c4d740020da54e644f9285b446371564f02bb4",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 84,
+      "steps": 600,
+      "max_hinge_step_before_deg": 13.573775291442871,
+      "max_hinge_step_after_deg": 13.509800910949707,
+      "max_hinge_speed_after_rad_s": 23.48688507080078,
+      "max_local_pose_change_deg": 1.3934173583984375,
+      "mean_local_pose_change_deg": 0.016771577298641205,
+      "max_foot_origin_change_m": 0.0002354328171350062,
+      "joint_limit_samples": 0,
+      "objective": 0.052369922399520874,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Deflect",
+  "category_source": "filename_hint_unverified"
+}

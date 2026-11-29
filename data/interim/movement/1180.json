@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1180_home_asen_workspace_soccerSim-core_data_media_animations_movement_special_dribble_angled_special_D000_to_D135_180_holdba.glb",
+  "sha256": "ba6274604699841cbb60ce814d5a23bc403b785b3227345116420be3e45b644a",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1180
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 41,
+  "fps": 99.99999850988391,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "9fc0339bfbcb8d7d74ed24cc3dec1b58d44716e9bb313ee95fd5a55fbf9d5416",
+  "original_npz_sha256": "23ce50e069b3fd43ae2818868861533cca87ecd574141bdc296d8dbbfba5fa16",
+  "root_translation_sha256": "6596790ce6fe04dcd894d46d693446f0e5b3c33ba55bfe27c5f65b637f138559",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1180_auto_repair.npz",
+    "historical_selected_npz_sha256": "9fc0339bfbcb8d7d74ed24cc3dec1b58d44716e9bb313ee95fd5a55fbf9d5416",
+    "details": {
+      "source": "data/interim/1180.npz",
+      "sha256": "23ce50e069b3fd43ae2818868861533cca87ecd574141bdc296d8dbbfba5fa16",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 41,
+      "steps": 600,
+      "max_hinge_step_before_deg": 89.4962158203125,
+      "max_hinge_step_after_deg": 5.9988322257995605,
+      "max_hinge_speed_after_rad_s": 10.436034202575684,
+      "max_local_pose_change_deg": 0.5243030190467834,
+      "mean_local_pose_change_deg": 0.021572649478912354,
+      "max_foot_origin_change_m": 0.0002901417319662869,
+      "joint_limit_samples": 0,
+      "objective": 0.024494823068380356,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "filename_hint_unverified"
+}

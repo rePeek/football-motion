@@ -1,0 +1,92 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 35,
+    "max_body_position_error_m": 5.855227414031106e-07,
+    "max_body_rotation_error_deg": 3.489930531941354e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 14.775041580200195,
+  "max_hinge_speed_rad_s": 25.787290573120117,
+  "review_flags": [
+    "joint_limits_exceeded"
+  ],
+  "frames": 35,
+  "fps": 99.99999894815333,
+  "dofs": 36,
+  "joint_limit_violation_samples": 33,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      0.07465389370918274,
+      0.11628472805023193
+    ],
+    "lowest_foot_after_range_m": [
+      2.9802322387695312e-08,
+      0.04163086786866188
+    ],
+    "root_z_correction_range_m": [
+      -0.07465389370918274,
+      -0.07465389370918274
+    ],
+    "root_z_correction_per_frame_m": [
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274,
+      -0.07465389370918274
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "c3793e629ac8740abe1a3d076fadab86ab4f754b0e0f3d667ea7224eed59bde5",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/movement/1189.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "old_fidelity_conflict",
+  "layout": "single_current_version",
+  "category": "Movement"
+}

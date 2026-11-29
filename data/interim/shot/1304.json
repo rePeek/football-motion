@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1304_home_asen_workspace_soccerSim-core_data_media_animations_shot_sprint_030.anim.glb",
+  "sha256": "4f69698b21e2c04e1534ee9cb9107128d46d8aa1e1880c427ade4491efda0ee9",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1304
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 55,
+  "fps": 99.99999602635717,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "13519237eaf45db3ffc70dbaad5de32a2f9776271356973570fd278cf485bb74",
+  "original_npz_sha256": "3b441e8bffd8c7e744e6ede2d74b4eef7a493e9b6872f159b02962b084ac1506",
+  "root_translation_sha256": "7364ddafd654849c76a08c9838bf86792760ea739cede62b4a85eeb71fb8283d",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1304_auto_repair.npz",
+    "historical_selected_npz_sha256": "13519237eaf45db3ffc70dbaad5de32a2f9776271356973570fd278cf485bb74",
+    "details": {
+      "source": "data/interim/1304.npz",
+      "sha256": "3b441e8bffd8c7e744e6ede2d74b4eef7a493e9b6872f159b02962b084ac1506",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 55,
+      "steps": 600,
+      "max_hinge_step_before_deg": 10.58908462524414,
+      "max_hinge_step_after_deg": 10.637582778930664,
+      "max_hinge_speed_after_rad_s": 18.55685043334961,
+      "max_local_pose_change_deg": 4.8828959465026855,
+      "mean_local_pose_change_deg": 0.15972331166267395,
+      "max_foot_origin_change_m": 0.001232324168086052,
+      "joint_limit_samples": 0,
+      "objective": 0.35373008251190186,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Shot",
+  "category_source": "filename_hint_unverified"
+}

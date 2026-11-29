@@ -1,0 +1,13 @@
+# Experimental integration sample only; not an approved training dataset.
+# Classes are filename hints, not original-manifest verified labels.
+motions:
+  - file: ../../data/interim/movement/1160_walk_diagonal.motion
+    weight: 1.0
+  - file: ../../data/interim/movement/1146_run_forward.motion
+    weight: 1.0
+  - file: ../../data/interim/movement/1102_turn_45.motion
+    weight: 1.0
+  - file: ../../data/interim/shot/1298_kick_sprint.motion
+    weight: 1.0
+  - file: ../../data/interim/interfere/1070_jump_idle_header.motion
+    weight: 1.0

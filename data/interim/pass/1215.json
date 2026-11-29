@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/1215_home_asen_workspace_soccerSim-core_data_media_animations_pass_dribble_lastditch_090_decel_ballside.anim_mirror.glb",
+  "sha256": "939813286fdcc39041abb6f6ca19b29be72511f3f25e5691e4bc808f6ff5072d",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1215
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 64,
+  "fps": 100.00000075688439,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "0ec2c903643fd9ddb89b33abe8d0c45b29b0e1ddbaba31329771c175281df86b",
+  "original_npz_sha256": "0ec2c903643fd9ddb89b33abe8d0c45b29b0e1ddbaba31329771c175281df86b",
+  "root_translation_sha256": "c4e81e1db9c5cf8238c4940984479f1f9a786f7a23f8ec43c218f887ff22e736",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "1215.npz",
+    "historical_selected_npz_sha256": "0ec2c903643fd9ddb89b33abe8d0c45b29b0e1ddbaba31329771c175281df86b",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Pass",
+  "category_source": "filename_hint_unverified",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/1215.npz",
+    "body": "right_thigh",
+    "frame": 35,
+    "lower_bound_deg": 6.289964040387762,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

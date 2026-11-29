@@ -1,0 +1,92 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 35,
+    "max_body_position_error_m": 5.094802872918081e-07,
+    "max_body_rotation_error_deg": 2.3867520212661475e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 23.444091796875,
+  "max_hinge_speed_rad_s": 39.457637786865234,
+  "review_flags": [
+    "joint_limits_exceeded"
+  ],
+  "frames": 35,
+  "fps": 99.99999894815333,
+  "dofs": 36,
+  "joint_limit_violation_samples": 29,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      -0.026981286704540253,
+      0.11061158776283264
+    ],
+    "lowest_foot_after_range_m": [
+      7.450580596923828e-09,
+      0.1375928819179535
+    ],
+    "root_z_correction_range_m": [
+      0.026981286704540253,
+      0.026981286704540253
+    ],
+    "root_z_correction_per_frame_m": [
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253,
+      0.026981286704540253
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "30d76ffe7b486145d3e5d4962c51bb63fbb428179fd3511306334be8c82ff24c",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/high_pass/1053.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "old_fidelity_conflict",
+  "layout": "single_current_version",
+  "category": "High Pass"
+}

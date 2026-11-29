@@ -1,0 +1,34 @@
+{
+  "source": "data/raw/0460_autogen_v0_b0_v1_b-44_a-45__mirror.glb",
+  "sha256": "060b34e0acb38d3dd6d71f3121d7c085c276953ee6487e74a1665f1a25dfe891",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 460
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "e4f5b33894289e43794d0ba419112547de575ea7f4558d067594dc93b0d45d25",
+  "original_npz_sha256": "e4f5b33894289e43794d0ba419112547de575ea7f4558d067594dc93b0d45d25",
+  "root_translation_sha256": "2bcfd5acd5743f839b2d8390cae1c52ff9e718b238b0831586725e5d8b2c6913",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "0460.npz",
+    "historical_selected_npz_sha256": "e4f5b33894289e43794d0ba419112547de575ea7f4558d067594dc93b0d45d25",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "user_confirmed_autogen"
+}

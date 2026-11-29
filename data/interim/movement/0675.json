@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/0675_autogen_v2_b0_v2_b-44_a-45.glb",
+  "sha256": "f98346e039e1ef9a649392316225a156c43c7526b9d33b69e0130f5a72458a25",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 675
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "10f3ac41e99bd0affcf38760243a76ae3e425d1d96f906fd3cd1aacb6c0d8123",
+  "original_npz_sha256": "988d88e3eb8bd51ef5c1ae2f95b6d89c07ee6f14a246d16305c0b9fa9d1d647f",
+  "root_translation_sha256": "44a3c611af34ae24df27c27159cb4beb2b7e2376cc0275497cbfc237d90582c0",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "0675_auto_repair.npz",
+    "historical_selected_npz_sha256": "10f3ac41e99bd0affcf38760243a76ae3e425d1d96f906fd3cd1aacb6c0d8123",
+    "details": {
+      "source": "data/interim/0675.npz",
+      "sha256": "988d88e3eb8bd51ef5c1ae2f95b6d89c07ee6f14a246d16305c0b9fa9d1d647f",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 25,
+      "steps": 600,
+      "max_hinge_step_before_deg": 39.53958511352539,
+      "max_hinge_step_after_deg": 11.65847396850586,
+      "max_hinge_speed_after_rad_s": 20.0228214263916,
+      "max_local_pose_change_deg": 4.585439205169678,
+      "mean_local_pose_change_deg": 0.0948648676276207,
+      "max_foot_origin_change_m": 0.0004066172114107758,
+      "joint_limit_samples": 0,
+      "objective": 0.21466577053070068,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "user_confirmed_autogen"
+}

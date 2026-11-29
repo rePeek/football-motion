@@ -1,0 +1,42 @@
+{
+  "source": "data/raw/0936_home_asen_workspace_soccerSim-core_data_media_animations_ballcontrol_walk_000.anim.glb",
+  "sha256": "437f3b2290c1ca9dd4bd71d987cf24db3423299b552f3b135d965bb778cf40b3",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 936
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 26,
+  "fps": 100.0,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "old_fidelity_conflict",
+  "current_npz_sha256": "73b2ab88f594c47bcab53ca72eb8e757bfa5b319eefdaff184bd4be275ead8d5",
+  "original_npz_sha256": "73b2ab88f594c47bcab53ca72eb8e757bfa5b319eefdaff184bd4be275ead8d5",
+  "root_translation_sha256": "b25ef5d35b553cb9c86fe05768ba668f4940f323014b4eb6ed117e2eddd4fbb5",
+  "processing": {
+    "kind": "converted",
+    "historical_selected_filename": "0936.npz",
+    "historical_selected_npz_sha256": "73b2ab88f594c47bcab53ca72eb8e757bfa5b319eefdaff184bd4be275ead8d5",
+    "details": null
+  },
+  "original_glb_unchanged": true,
+  "category": "Ball Control",
+  "category_source": "filename_hint_unverified",
+  "fidelity_constraint_evidence": {
+    "source": "data/interim/0936.npz",
+    "body": "right_lower_arm",
+    "frame": 12,
+    "lower_bound_deg": 5.717190295696657,
+    "pose_tolerance_deg": 5,
+    "scope": "old local-rotation fidelity bound, not physical infeasibility"
+  }
+}

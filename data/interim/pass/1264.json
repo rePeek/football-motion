@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1264_home_asen_workspace_soccerSim-core_data_media_animations_pass_walk_045.anim.glb",
+  "sha256": "2e3fd7d6c8878e766221568fd7880a7d2955a6a80168e168adb753aa4d03f037",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1264
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 53,
+  "fps": 100.00000366797828,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "d032f7d4485727251f2a80698965827159dcdad519f87ee91e0af91b7dfc8437",
+  "original_npz_sha256": "e130437f83764f0a1754e8567a62bc95d87fc3dd414ed656d001cdb141359b86",
+  "root_translation_sha256": "4bdc2d84549c9254fcccf00582494f568e4890ec9f4cb86617b49700bbcdc303",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1264_auto_repair.npz",
+    "historical_selected_npz_sha256": "d032f7d4485727251f2a80698965827159dcdad519f87ee91e0af91b7dfc8437",
+    "details": {
+      "source": "data/interim/1264.npz",
+      "sha256": "e130437f83764f0a1754e8567a62bc95d87fc3dd414ed656d001cdb141359b86",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 53,
+      "steps": 600,
+      "max_hinge_step_before_deg": 42.82133865356445,
+      "max_hinge_step_after_deg": 10.058505058288574,
+      "max_hinge_speed_after_rad_s": 17.469030380249023,
+      "max_local_pose_change_deg": 0.6918271780014038,
+      "mean_local_pose_change_deg": 0.023849748075008392,
+      "max_foot_origin_change_m": 0.00016669697652105242,
+      "joint_limit_samples": 0,
+      "objective": 0.04757903888821602,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Pass",
+  "category_source": "filename_hint_unverified"
+}

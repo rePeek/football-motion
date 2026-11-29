@@ -1,0 +1,84 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 27,
+    "max_body_position_error_m": 5.670768246091029e-07,
+    "max_body_rotation_error_deg": 2.8636439310503192e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 20.283056259155273,
+  "max_hinge_speed_rad_s": 35.02846908569336,
+  "review_flags": [
+    "joint_limits_exceeded"
+  ],
+  "frames": 27,
+  "fps": 100.00000366797828,
+  "dofs": 36,
+  "joint_limit_violation_samples": 19,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      0.04489055275917053,
+      0.11515520513057709
+    ],
+    "lowest_foot_after_range_m": [
+      2.9802322387695312e-08,
+      0.07026468217372894
+    ],
+    "root_z_correction_range_m": [
+      -0.04489055275917053,
+      -0.04489055275917053
+    ],
+    "root_z_correction_per_frame_m": [
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053,
+      -0.04489055275917053
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "c66722c95cfadb4ddc75ba90377562e9b425118acd948160aadec99a2387a808",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/pass/1276.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "old_fidelity_conflict",
+  "layout": "single_current_version",
+  "category": "Pass"
+}

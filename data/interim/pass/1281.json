@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1281_home_asen_workspace_soccerSim-core_data_media_animations_pass_walk_nonbase_D045_pass00_header_headheight.anim_mirror.glb",
+  "sha256": "1f185ef860dd228eb534664236a5e325a7a16dc0641ac8c17b418d894fe04192",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1281
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 33,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "d12d415614b309deb79df5e09133762af1b6644a9dacbf043bdf259b488457d4",
+  "original_npz_sha256": "1e9f220fa071c245eab33f96e7ca27a6537154b664c2f57fc026db5ec13050af",
+  "root_translation_sha256": "7c0176e7922415bc87a6124ed67ac1d89462f6b3988f89bfac1f9b33cf50629a",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1281_auto_repair.npz",
+    "historical_selected_npz_sha256": "d12d415614b309deb79df5e09133762af1b6644a9dacbf043bdf259b488457d4",
+    "details": {
+      "source": "data/interim/1281.npz",
+      "sha256": "1e9f220fa071c245eab33f96e7ca27a6537154b664c2f57fc026db5ec13050af",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 33,
+      "steps": 600,
+      "max_hinge_step_before_deg": 11.946603775024414,
+      "max_hinge_step_after_deg": 9.606779098510742,
+      "max_hinge_speed_after_rad_s": 16.680837631225586,
+      "max_local_pose_change_deg": 1.953810691833496,
+      "mean_local_pose_change_deg": 0.0575164258480072,
+      "max_foot_origin_change_m": 0.00033961463486775756,
+      "joint_limit_samples": 0,
+      "objective": 0.0987745076417923,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Pass",
+  "category_source": "filename_hint_unverified"
+}

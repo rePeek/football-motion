@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1266_home_asen_workspace_soccerSim-core_data_media_animations_pass_walk_090.anim.glb",
+  "sha256": "e3fbe7361b60880ab2a40f6810dad0d911191e7d330cb4980dd7b4eb59126485",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1266
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 56,
+  "fps": 99.99999783255842,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "a6c5a778e5123a37056672b6523f6c53e173ec304c55c404aca266c0a131a2a5",
+  "original_npz_sha256": "c3ee3842d1fee0eeb06420629d5930b82f1a05ba6f8ba1af85637c3bec46185f",
+  "root_translation_sha256": "203a2f436f61ff7c916be590ac318f369fd4f3954852850da928f99d4338ae8c",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1266_auto_repair.npz",
+    "historical_selected_npz_sha256": "a6c5a778e5123a37056672b6523f6c53e173ec304c55c404aca266c0a131a2a5",
+    "details": {
+      "source": "data/interim/1266.npz",
+      "sha256": "c3ee3842d1fee0eeb06420629d5930b82f1a05ba6f8ba1af85637c3bec46185f",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 56,
+      "steps": 600,
+      "max_hinge_step_before_deg": 33.49993133544922,
+      "max_hinge_step_after_deg": 14.880444526672363,
+      "max_hinge_speed_after_rad_s": 25.84634780883789,
+      "max_local_pose_change_deg": 0.6170238852500916,
+      "mean_local_pose_change_deg": 0.025019772350788116,
+      "max_foot_origin_change_m": 0.0012642695801332593,
+      "joint_limit_samples": 0,
+      "objective": 0.06574056297540665,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Pass",
+  "category_source": "filename_hint_unverified"
+}

@@ -1,0 +1,80 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 25,
+    "max_body_position_error_m": 4.6271645715023624e-07,
+    "max_body_rotation_error_deg": 2.4925500838435255e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 23.125022888183594,
+  "max_hinge_speed_rad_s": 40.360774993896484,
+  "review_flags": [],
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "dofs": 36,
+  "joint_limit_violation_samples": 0,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      0.06254859268665314,
+      0.17924553155899048
+    ],
+    "lowest_foot_after_range_m": [
+      1.4901161193847656e-08,
+      0.11669695377349854
+    ],
+    "root_z_correction_range_m": [
+      -0.06254859268665314,
+      -0.06254859268665314
+    ],
+    "root_z_correction_per_frame_m": [
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314,
+      -0.06254859268665314
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "c0341a3126aa26990967eca5fc0302d4d2ecd6cf1553539003f6d0ebd43e2dbc",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/trap/1356.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "unresolved",
+  "layout": "single_current_version",
+  "category": "Trap"
+}

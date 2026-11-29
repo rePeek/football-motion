@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1097_home_asen_workspace_soccerSim-core_data_media_animations_movement_dribble_angled_D135_045_decel.anim_mirror.glb",
+  "sha256": "25ffd1af5554722d047897abe8a9c839dd5e9cf709a0e2bd2b8b42ce2e190cb5",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1097
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "1e5c8208c8d53b0ce7c9b0fb01f9e4aefa79109f59c71fea54d32a5b92c7b9fd",
+  "original_npz_sha256": "862b2c6812e3073a5c6126c0b11f4e6cecc6f8ee47c43e1679cb55efdce4512a",
+  "root_translation_sha256": "357a55e2c987d76fbab687b7b30217a5c5a6e27def224d209a42aa92cb26cd99",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1097_auto_repair.npz",
+    "historical_selected_npz_sha256": "1e5c8208c8d53b0ce7c9b0fb01f9e4aefa79109f59c71fea54d32a5b92c7b9fd",
+    "details": {
+      "source": "data/interim/1097.npz",
+      "sha256": "862b2c6812e3073a5c6126c0b11f4e6cecc6f8ee47c43e1679cb55efdce4512a",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 25,
+      "steps": 600,
+      "max_hinge_step_before_deg": 5.475021839141846,
+      "max_hinge_step_after_deg": 5.59379243850708,
+      "max_hinge_speed_after_rad_s": 9.674490928649902,
+      "max_local_pose_change_deg": 3.4043357372283936,
+      "mean_local_pose_change_deg": 0.037461623549461365,
+      "max_foot_origin_change_m": 0.0010312637314200401,
+      "joint_limit_samples": 0,
+      "objective": 0.07340534031391144,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "filename_hint_unverified"
+}

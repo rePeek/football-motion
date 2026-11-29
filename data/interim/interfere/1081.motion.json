@@ -1,0 +1,82 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 27,
+    "max_body_position_error_m": 4.619960805030132e-07,
+    "max_body_rotation_error_deg": 1.9654475181596354e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 19.150997161865234,
+  "max_hinge_speed_rad_s": 33.424781799316406,
+  "review_flags": [],
+  "frames": 27,
+  "fps": 100.00000366797828,
+  "dofs": 36,
+  "joint_limit_violation_samples": 0,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      0.040939927101135254,
+      0.10827434808015823
+    ],
+    "lowest_foot_after_range_m": [
+      0.0,
+      0.06733442097902298
+    ],
+    "root_z_correction_range_m": [
+      -0.040939927101135254,
+      -0.040939927101135254
+    ],
+    "root_z_correction_per_frame_m": [
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254,
+      -0.040939927101135254
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "0d0a07933edd6d7a6562945716ade153b712cf7035c4dad29c1b46222ba99495",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/interfere/1081.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "unresolved",
+  "layout": "single_current_version",
+  "category": "Interfere"
+}

@@ -8,11 +8,11 @@
 third_party/ProtoMotions/     官方v3.3 Git Submodule，源码不修改
 data/raw/                    原始动画GLB和源骨架，直接平铺、只读
 data/rigs/                   从XML生成的skeleton.json和skeleton.hpp
-data/interim/                候选动作.npz及同名.json，直接平铺
+data/interim/                10个动作类别目录，每条只保留一套当前文件
 data/training/motions/       已验收.motion，目前为空
-configs/training/            训练配置预留
-tools/                       数据准备工具
-tests/                       回归测试
+configs/training/            ASE/Mimic实验配置
+tools/                       数据准备、检查、预览、训练入口及共用模块
+tests/                       数据、运动学、训练三组回归测试及Blender验证
 docs/                        文档目录
 .venv/                       根目录唯一uv环境，不提交
 pyproject.toml / uv.lock      Python依赖及锁文件
@@ -43,10 +43,10 @@ python3 tools/amp_pipeline.py generate \
   --output /tmp/football-motion-rig-check
 
 blender -b --python-exit-code 1 --python tools/prepare_motion.py -- \
-  data/raw/CLIP.glb data/interim/CLIP.npz
+  data/raw/CLIP.glb data/interim/movement/CLIP.npz
 
 uv run --locked python tools/export_motion.py \
-  data/interim/CLIP.npz data/interim/CLIP.motion
+  data/interim/movement/CLIP.npz data/interim/movement/CLIP.motion
 
 uv run --locked python -m unittest discover -s tests -v
 blender -b --python-exit-code 1 --python tests/validate_motion.py
@@ -58,7 +58,13 @@ blender -b --python-exit-code 1 --python tests/validate_motion.py
 
 ## 当前状态
 
-根目录uv环境已安装，官方v3.3源码可编辑导入、Newton/MuJoCo导入、PyTorch CUDA计算、Warp GPU初始化及10项本地测试均通过。根项目只声明torch、numpy及protomotions[newton]，不导入额外requirements。单片38帧 `.motion` 已导出并重载验证，36DoF范围检查无超界。接触、运动库回放与短时训练尚未验收，暂无已验收训练动作。
+当前1444条动作：1038条运动学候选、288条旧保真约束冲突、118条未解决，尚无正式训练验收动作。统计与约束见 [docs/motion_coverage.md](docs/motion_coverage.md)。
 
-原始动作分类、批处理和足球专项任务仍待完成；先验证纯人体运动跟踪。已删除的参考仓库和历史实验目录不属于运行或测试依赖，不会自动恢复。
+候选.motion保留局部旋转作审计；实际训练前使用pack_hinge_library.py打包官方.pt，避免上游的全关节exp-map插值假设。来源分类、接触标注、充分训练后的质量评估和足球任务仍待完成。
+
+目标为 **ASE LLC 的运动能力覆盖与物理可用性**，不追求旧5°保真门槛100%通过。训练使用前仍需物理与语义验收。预览用法见 [docs/raw_glb_review.md](docs/raw_glb_review.md)。
+
+每条动作只保留一套当前文件，无repair/continuous后缀、无备份。来源与处理历史在同名JSON，当前索引为docs/motion_coverage.json。原始GLB保留1452条，Celebration和Special共8条不进入当前动作集。
+
+类别目录：movement、ball_control、pass、high_pass、shot、trap、sliding、trip_recovery、deflect、interfere。目录表示动作类别，不表示检查是否通过。
 

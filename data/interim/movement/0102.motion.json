@@ -1,0 +1,80 @@
+{
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "format": "RobotState.motion",
+  "quaternion_order": "XYZW",
+  "dof_representation": "xyz_hinges",
+  "dof_velocity_representation": "time_derivative_of_xyz_hinges",
+  "native_fk": {
+    "engine": "newton",
+    "frames_checked": 25,
+    "max_body_position_error_m": 4.495115035751951e-07,
+    "max_body_rotation_error_deg": 2.8626893254113384e-05,
+    "position_tolerance_m": 0.0001,
+    "rotation_tolerance_deg": 0.02,
+    "passed": true
+  },
+  "max_hinge_step_deg": 13.245773315429688,
+  "max_hinge_speed_rad_s": 23.11820411682129,
+  "review_flags": [],
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "dofs": 36,
+  "joint_limit_violation_samples": 0,
+  "grounding": {
+    "mode": "offset",
+    "ground_height_m": 0.0,
+    "assumption": "no_contact_phase_inference",
+    "lowest_foot_before_range_m": [
+      0.08552408218383789,
+      0.11696484684944153
+    ],
+    "lowest_foot_after_range_m": [
+      2.9802322387695312e-08,
+      0.03144076466560364
+    ],
+    "root_z_correction_range_m": [
+      -0.08552408218383789,
+      -0.08552408218383789
+    ],
+    "root_z_correction_per_frame_m": [
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789,
+      -0.08552408218383789
+    ],
+    "xy_and_joint_rotations_unchanged": true,
+    "velocities_recomputed": true,
+    "no_slip_or_dynamics_validated": false
+  },
+  "source_sha256": "faa7bc47fec27936519dc921314179c80f6f858083f200e326235221798d3f7b",
+  "roundtrip_passed": true,
+  "contacts_validated": false,
+  "training_eligible": false,
+  "source": "data/interim/movement/0102.npz",
+  "xml_sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+  "review_status": "kinematic_candidate",
+  "layout": "single_current_version",
+  "category": "Movement"
+}

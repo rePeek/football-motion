@@ -7,7 +7,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from prepare_motion import main
 
-reference = Path('data/interim/0886_ballcontrol_idle_000.npz')
+reference = Path('data/interim/ball_control/0886_ballcontrol_idle_000.npz')
 manifest = json.loads(reference.with_suffix('.json').read_text())
 with tempfile.TemporaryDirectory() as directory:
     output = Path(directory) / 'clip.npz'

@@ -48,6 +48,8 @@
 
             UV_PYTHON = "${pkgs.python311}/bin/python3.11";
             UV_PYTHON_DOWNLOADS = "never";
+            # Triton otherwise invokes /sbin/ldconfig, which NixOS does not provide.
+            TRITON_LIBCUDA_PATH = "/run/opengl-driver/lib";
           };
         });
     };

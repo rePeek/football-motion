@@ -1,0 +1,44 @@
+{
+  "source": "data/raw/0622_autogen_v2_b0_v1_b-135_a45__mirror.glb",
+  "sha256": "b40f29ca3dc9b9cf6e3dbbfb46f41e6112a67732cea31640ec3134ab0b8becd4",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 622
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "47d01b5ef3ef24da78be348d50c1414d7f39c0740d240163242e80fe8e12b887",
+  "original_npz_sha256": "bd455750e78b72a78e8897259dad5d92f69a6f5756611512fa19f0ef321a7361",
+  "root_translation_sha256": "70a10fd258fc2f3dbe4ce0efcb3b90687935690403147f26932749d9cc85b019",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "0622_retry_repair.npz",
+    "historical_selected_npz_sha256": "47d01b5ef3ef24da78be348d50c1414d7f39c0740d240163242e80fe8e12b887",
+    "details": {
+      "source": "data/interim/0622.npz",
+      "sha256": "bd455750e78b72a78e8897259dad5d92f69a6f5756611512fa19f0ef321a7361",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "steps": 3000,
+      "multistarts": 3,
+      "max_local_pose_change_deg": 4.912138938903809,
+      "max_foot_origin_change_m": 0.0030710173305124044,
+      "training_eligible": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Movement",
+  "category_source": "user_confirmed_autogen"
+}

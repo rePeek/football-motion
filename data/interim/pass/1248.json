@@ -1,0 +1,44 @@
+{
+  "source": "data/raw/1248_home_asen_workspace_soccerSim-core_data_media_animations_pass_sprint_090.anim.glb",
+  "sha256": "04bc3c29adf987f42043adb17c1d4b3bfe84f92e6a9bf444ac2552a838b0162e",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1248
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 56,
+  "fps": 99.99999783255842,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "38c2995c79d3f30fc0a862ad256697940a3b4477fda35e6780c9329881f7c521",
+  "original_npz_sha256": "3459c987e799413128dc984a6398dd275ed9ec18d07781c3ff3e83318f6aa245",
+  "root_translation_sha256": "a075cbef4556717109a1f402fbdf782f8bc8ed5a4a863a5b7dba7189ddba4621",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1248_retry_repair.npz",
+    "historical_selected_npz_sha256": "38c2995c79d3f30fc0a862ad256697940a3b4477fda35e6780c9329881f7c521",
+    "details": {
+      "source": "data/interim/1248.npz",
+      "sha256": "3459c987e799413128dc984a6398dd275ed9ec18d07781c3ff3e83318f6aa245",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "steps": 3000,
+      "multistarts": 3,
+      "max_local_pose_change_deg": 4.129439353942871,
+      "max_foot_origin_change_m": 0.009199065156280994,
+      "training_eligible": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Pass",
+  "category_source": "filename_hint_unverified"
+}

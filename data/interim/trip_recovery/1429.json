@@ -1,0 +1,51 @@
+{
+  "source": "data/raw/1429_home_asen_workspace_soccerSim-core_data_media_animations_trip_trip_t1_walk_000_protectfront.anim_mirror.glb",
+  "sha256": "ef21339b95bb7d3b72c02b49b2f456f8d2f138972af521e98e6eeaf11088d49f",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 1429
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 25,
+  "fps": 100.00000223517424,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false,
+  "layout": "single_current_version",
+  "review_status": "kinematic_candidate",
+  "current_npz_sha256": "d1e33fb93eb9bd9968d6a264a1ba4ac46a19974900fae38aea0acaa0815b9150",
+  "original_npz_sha256": "6f4d06ecb58efba8660b65a4396b95bbfb6bc892a74ac017fe5f7a01dad5638b",
+  "root_translation_sha256": "49ca3ccaba547977a41a4d2cc2f896d9865f63d99061bac47697dfc495814365",
+  "processing": {
+    "kind": "retargeted",
+    "historical_selected_filename": "1429_auto_repair.npz",
+    "historical_selected_npz_sha256": "d1e33fb93eb9bd9968d6a264a1ba4ac46a19974900fae38aea0acaa0815b9150",
+    "details": {
+      "source": "data/interim/1429.npz",
+      "sha256": "6f4d06ecb58efba8660b65a4396b95bbfb6bc892a74ac017fe5f7a01dad5638b",
+      "source_motion_unchanged": true,
+      "root_xyz_unchanged": true,
+      "frames": 25,
+      "steps": 600,
+      "max_hinge_step_before_deg": 13.874980926513672,
+      "max_hinge_step_after_deg": 13.5042142868042,
+      "max_hinge_speed_after_rad_s": 23.003475189208984,
+      "max_local_pose_change_deg": 4.835422515869141,
+      "mean_local_pose_change_deg": 0.12116675078868866,
+      "max_foot_origin_change_m": 0.00014269424718804657,
+      "joint_limit_samples": 0,
+      "objective": 0.26345276832580566,
+      "training_eligible": false,
+      "contact_ik_or_dynamics_validated": false
+    }
+  },
+  "original_glb_unchanged": true,
+  "category": "Trip / Recovery",
+  "category_source": "filename_hint_unverified"
+}
