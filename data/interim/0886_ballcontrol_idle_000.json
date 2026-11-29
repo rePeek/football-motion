@@ -1,0 +1,20 @@
+{
+  "source": "data/raw/0886_home_asen_workspace_soccerSim-core_data_media_animations_ballcontrol_idle_000.anim.glb",
+  "sha256": "ccb350fdeb3011d3bea8abe9cc7b4e5b728e547aa20426a25ef0e6973c56b8c4",
+  "source_animation_extras": {
+    "source_fps": 100,
+    "clip_id": 886
+  },
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "frames": 38,
+  "fps": 99.99999871125094,
+  "training_eligible": false,
+  "status": "amp36_unvalidated_no_contact_correction",
+  "touch_metadata_valid": false,
+  "root_motion": "full scene FK including player @ body; no ground shift applied",
+  "framework": "protomotions",
+  "robot_name": "amp",
+  "actuated_dof_count": 36,
+  "skeleton": "data/rigs/skeleton.json",
+  "hinge_projection": false
+}

@@ -1,0 +1,887 @@
+{
+  "rig_version": "football_player_protomotions_amp36_v1",
+  "units": "metres",
+  "up_axis": "Z",
+  "forward_axis": "X",
+  "body_count": 15,
+  "actuated_dof_count": 36,
+  "source": {
+    "file": "amp_humanoid.xml",
+    "sha256": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818"
+  },
+  "initial_placement": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "joint_angle_unit": "degree",
+  "dof_body_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "dof_offsets": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+  ],
+  "joint_order": [
+    "abdomen_x",
+    "abdomen_y",
+    "abdomen_z",
+    "neck_x",
+    "neck_y",
+    "neck_z",
+    "right_shoulder_x",
+    "right_shoulder_y",
+    "right_shoulder_z",
+    "right_elbow_x",
+    "right_elbow_y",
+    "right_elbow_z",
+    "left_shoulder_x",
+    "left_shoulder_y",
+    "left_shoulder_z",
+    "left_elbow_x",
+    "left_elbow_y",
+    "left_elbow_z",
+    "right_hip_x",
+    "right_hip_y",
+    "right_hip_z",
+    "right_knee_x",
+    "right_knee_y",
+    "right_knee_z",
+    "right_ankle_x",
+    "right_ankle_y",
+    "right_ankle_z",
+    "left_hip_x",
+    "left_hip_y",
+    "left_hip_z",
+    "left_knee_x",
+    "left_knee_y",
+    "left_knee_z",
+    "left_ankle_x",
+    "left_ankle_y",
+    "left_ankle_z"
+  ],
+  "actuators": [
+    {
+      "name": "abdomen_x",
+      "gear": "200",
+      "joint": "abdomen_x"
+    },
+    {
+      "name": "abdomen_y",
+      "gear": "200",
+      "joint": "abdomen_y"
+    },
+    {
+      "name": "abdomen_z",
+      "gear": "200",
+      "joint": "abdomen_z"
+    },
+    {
+      "name": "neck_x",
+      "gear": "50",
+      "joint": "neck_x"
+    },
+    {
+      "name": "neck_y",
+      "gear": "50",
+      "joint": "neck_y"
+    },
+    {
+      "name": "neck_z",
+      "gear": "50",
+      "joint": "neck_z"
+    },
+    {
+      "name": "right_shoulder_x",
+      "gear": "100",
+      "joint": "right_shoulder_x"
+    },
+    {
+      "name": "right_shoulder_y",
+      "gear": "100",
+      "joint": "right_shoulder_y"
+    },
+    {
+      "name": "right_shoulder_z",
+      "gear": "100",
+      "joint": "right_shoulder_z"
+    },
+    {
+      "name": "right_elbow_x",
+      "gear": "70",
+      "joint": "right_elbow_x"
+    },
+    {
+      "name": "right_elbow_y",
+      "gear": "70",
+      "joint": "right_elbow_y"
+    },
+    {
+      "name": "right_elbow_z",
+      "gear": "70",
+      "joint": "right_elbow_z"
+    },
+    {
+      "name": "left_shoulder_x",
+      "gear": "100",
+      "joint": "left_shoulder_x"
+    },
+    {
+      "name": "left_shoulder_y",
+      "gear": "100",
+      "joint": "left_shoulder_y"
+    },
+    {
+      "name": "left_shoulder_z",
+      "gear": "100",
+      "joint": "left_shoulder_z"
+    },
+    {
+      "name": "left_elbow_x",
+      "gear": "70",
+      "joint": "left_elbow_x"
+    },
+    {
+      "name": "left_elbow_y",
+      "gear": "70",
+      "joint": "left_elbow_y"
+    },
+    {
+      "name": "left_elbow_z",
+      "gear": "70",
+      "joint": "left_elbow_z"
+    },
+    {
+      "name": "right_hip_x",
+      "gear": "200",
+      "joint": "right_hip_x"
+    },
+    {
+      "name": "right_hip_z",
+      "gear": "200",
+      "joint": "right_hip_z"
+    },
+    {
+      "name": "right_hip_y",
+      "gear": "200",
+      "joint": "right_hip_y"
+    },
+    {
+      "name": "right_knee_x",
+      "gear": "150",
+      "joint": "right_knee_x"
+    },
+    {
+      "name": "right_knee_y",
+      "gear": "150",
+      "joint": "right_knee_y"
+    },
+    {
+      "name": "right_knee_z",
+      "gear": "150",
+      "joint": "right_knee_z"
+    },
+    {
+      "name": "right_ankle_x",
+      "gear": "90",
+      "joint": "right_ankle_x"
+    },
+    {
+      "name": "right_ankle_y",
+      "gear": "90",
+      "joint": "right_ankle_y"
+    },
+    {
+      "name": "right_ankle_z",
+      "gear": "90",
+      "joint": "right_ankle_z"
+    },
+    {
+      "name": "left_hip_x",
+      "gear": "200",
+      "joint": "left_hip_x"
+    },
+    {
+      "name": "left_hip_z",
+      "gear": "200",
+      "joint": "left_hip_z"
+    },
+    {
+      "name": "left_hip_y",
+      "gear": "200",
+      "joint": "left_hip_y"
+    },
+    {
+      "name": "left_knee_x",
+      "gear": "150",
+      "joint": "left_knee_x"
+    },
+    {
+      "name": "left_knee_y",
+      "gear": "150",
+      "joint": "left_knee_y"
+    },
+    {
+      "name": "left_knee_z",
+      "gear": "150",
+      "joint": "left_knee_z"
+    },
+    {
+      "name": "left_ankle_x",
+      "gear": "90",
+      "joint": "left_ankle_x"
+    },
+    {
+      "name": "left_ankle_y",
+      "gear": "90",
+      "joint": "left_ankle_y"
+    },
+    {
+      "name": "left_ankle_z",
+      "gear": "90",
+      "joint": "left_ankle_z"
+    }
+  ],
+  "actuator_to_joint_index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "bones": [
+    {
+      "name": "pelvis",
+      "parent": null,
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "joints": [
+        {
+          "type": "free",
+          "name": "root",
+          "limited": "false",
+          "actuatorfrclimited": "false"
+        }
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "pelvis",
+      "offset": [
+        0.0,
+        0.0,
+        0.236151
+      ],
+      "joints": [
+        {
+          "name": "abdomen_x",
+          "pos": "0 0 0",
+          "axis": "1 0 0",
+          "range": "-60 60",
+          "stiffness": "1000",
+          "damping": "100",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "abdomen_y",
+          "pos": "0 0 0",
+          "axis": "0 1 0",
+          "range": "-60 90",
+          "stiffness": "1000",
+          "damping": "100",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "abdomen_z",
+          "pos": "0 0 0",
+          "axis": "0 0 1",
+          "range": "-50 50",
+          "stiffness": "1000",
+          "damping": "100",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "offset": [
+        0.0,
+        0.0,
+        0.223894
+      ],
+      "joints": [
+        {
+          "name": "neck_x",
+          "axis": "1 0 0",
+          "range": "-50 50",
+          "stiffness": "100",
+          "damping": "10",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "neck_y",
+          "axis": "0 1 0",
+          "range": "-40 60",
+          "stiffness": "100",
+          "damping": "10",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "neck_z",
+          "axis": "0 0 1",
+          "range": "-45 45",
+          "stiffness": "100",
+          "damping": "10",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "right_upper_arm",
+      "parent": "torso",
+      "offset": [
+        -0.02405,
+        -0.18311,
+        0.2435
+      ],
+      "joints": [
+        {
+          "name": "right_shoulder_x",
+          "axis": "1 0 0",
+          "range": "-180 45",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_shoulder_y",
+          "axis": "0 1 0",
+          "range": "-180 60",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_shoulder_z",
+          "axis": "0 0 1",
+          "range": "-90 90",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "right_lower_arm",
+      "parent": "right_upper_arm",
+      "offset": [
+        0.0,
+        0.0,
+        -0.274788
+      ],
+      "joints": [
+        {
+          "name": "right_elbow_x",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_elbow_y",
+          "axis": "0 1 0",
+          "range": "-160 0",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_elbow_z",
+          "axis": "0 0 1",
+          "range": "-30 30",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "right_hand",
+      "parent": "right_lower_arm",
+      "offset": [
+        0.0,
+        0.0,
+        -0.258947
+      ],
+      "joints": []
+    },
+    {
+      "name": "left_upper_arm",
+      "parent": "torso",
+      "offset": [
+        -0.02405,
+        0.18311,
+        0.2435
+      ],
+      "joints": [
+        {
+          "name": "left_shoulder_x",
+          "axis": "1 0 0",
+          "range": "-45 180",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_shoulder_y",
+          "axis": "0 1 0",
+          "range": "-180 60",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_shoulder_z",
+          "axis": "0 0 1",
+          "range": "-90 90",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "left_lower_arm",
+      "parent": "left_upper_arm",
+      "offset": [
+        0.0,
+        0.0,
+        -0.274788
+      ],
+      "joints": [
+        {
+          "name": "left_elbow_x",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_elbow_y",
+          "axis": "0 1 0",
+          "range": "-160 0",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_elbow_z",
+          "axis": "0 0 1",
+          "range": "-30 30",
+          "stiffness": "300",
+          "damping": "30",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "left_hand",
+      "parent": "left_lower_arm",
+      "offset": [
+        0.0,
+        0.0,
+        -0.258947
+      ],
+      "joints": []
+    },
+    {
+      "name": "right_thigh",
+      "parent": "pelvis",
+      "offset": [
+        0.0,
+        -0.084887,
+        0.0
+      ],
+      "joints": [
+        {
+          "name": "right_hip_x",
+          "axis": "1 0 0",
+          "range": "-60 15",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_hip_y",
+          "axis": "0 1 0",
+          "range": "-140 60",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_hip_z",
+          "axis": "0 0 1",
+          "range": "-60 35",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "right_shin",
+      "parent": "right_thigh",
+      "offset": [
+        0.0,
+        0.0,
+        -0.421546
+      ],
+      "joints": [
+        {
+          "name": "right_knee_x",
+          "pos": "0 0 0",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_knee_y",
+          "pos": "0 0 0",
+          "axis": "0 1 0",
+          "range": "0 160",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_knee_z",
+          "pos": "0 0 0",
+          "axis": "0 0 1",
+          "range": "-30 30",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "right_foot",
+      "parent": "right_shin",
+      "offset": [
+        0.0,
+        0.0,
+        -0.40987
+      ],
+      "joints": [
+        {
+          "name": "right_ankle_x",
+          "pos": "0 0 0",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_ankle_y",
+          "pos": "0 0 0",
+          "axis": "0 1 0",
+          "range": "-55 55",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "right_ankle_z",
+          "pos": "0 0 0",
+          "axis": "0 0 1",
+          "range": "-40 40",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "left_thigh",
+      "parent": "pelvis",
+      "offset": [
+        0.0,
+        0.084887,
+        0.0
+      ],
+      "joints": [
+        {
+          "name": "left_hip_x",
+          "axis": "1 0 0",
+          "range": "-15 60",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_hip_y",
+          "axis": "0 1 0",
+          "range": "-140 60",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_hip_z",
+          "axis": "0 0 1",
+          "range": "-35 60",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "left_shin",
+      "parent": "left_thigh",
+      "offset": [
+        0.0,
+        0.0,
+        -0.421546
+      ],
+      "joints": [
+        {
+          "name": "left_knee_x",
+          "pos": "0 0 0",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_knee_y",
+          "pos": "0 0 0",
+          "axis": "0 1 0",
+          "range": "0 160",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_knee_z",
+          "pos": "0 0 0",
+          "axis": "0 0 1",
+          "range": "-30 30",
+          "stiffness": "500",
+          "damping": "50",
+          "armature": ".02",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    },
+    {
+      "name": "left_foot",
+      "parent": "left_shin",
+      "offset": [
+        0.0,
+        0.0,
+        -0.40987
+      ],
+      "joints": [
+        {
+          "name": "left_ankle_x",
+          "pos": "0 0 0",
+          "axis": "1 0 0",
+          "range": "-30 30",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_ankle_y",
+          "pos": "0 0 0",
+          "axis": "0 1 0",
+          "range": "-55 55",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        },
+        {
+          "name": "left_ankle_z",
+          "pos": "0 0 0",
+          "axis": "0 0 1",
+          "range": "-40 40",
+          "stiffness": "400",
+          "damping": "40",
+          "armature": ".01",
+          "type": "hinge",
+          "limited": "true",
+          "solimplimit": "0 .99 .01"
+        }
+      ]
+    }
+  ]
+}

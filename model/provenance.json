@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/NVlabs/ProtoMotions",
+  "commit": "13de0cccd06f53ce5c9cf9ec7d1932c7da73610f",
+  "files": {
+    "LICENSE.md": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b",
+    "NOTICE.txt": "cbbe13e6885e7c9dc94523c598b48146e337b70f6683c5799b9cea349ac1a8aa",
+    "amp_humanoid.xml": "b11fc630cf8f45fe8086a1f38cc40c7a25acd15a647e6a9a11fbb8bde3201818",
+    "control.py": "97f4010cadee0e8041bf5d5bc5ab0a8c4f767723080d3e8c5d306c355bcc725f"
+  },
+  "upstream_paths": {
+    "LICENSE.md": "LICENSE.md",
+    "NOTICE.txt": "legal/THIRD-PARTY SOFTWARE NOTICES AND ASSET LICENSES - ProtoMotions.txt",
+    "amp_humanoid.xml": "protomotions/data/assets/mjcf/amp_humanoid.xml",
+    "control.py": "protomotions/robot_configs/amp.py"
+  },
+  "license_note": "Source is Apache-2.0; bundled third-party notices retained. No independent asset authorization audit completed."
+}
