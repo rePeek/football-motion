@@ -1,0 +1,21 @@
+# ASE LLC experiment parameters; single source of truth for train_ase.py and ase.py.
+# Measured on RTX 4060 Ti 16GB: 1024 envs / 4096 batch keeps discriminator and
+# PPO update ratios and ~20.4k samples/s. Not a convergence or quality claim.
+run:
+  num_envs: 1024
+  batch_size: 4096
+  iterations: 1000
+  num_steps: 32          # upstream rollout length; must stay in sync with the recipe
+  history_steps: 4       # ~0.133 s; most source clips are only ~0.24 s long
+  checkpoint_every: 1000
+
+dataset:
+  # Sampling shares by semantic category; categories are filename hints.
+  weights:
+    Movement: 0.55
+    Ball Control: 0.15
+    Pass: 0.10
+    High Pass: 0.025
+    Shot: 0.075
+    Trap: 0.10
+  movement_procedural_fraction: 0.30
