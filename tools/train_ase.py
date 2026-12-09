@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Launch experimental ASE LLC using parameters from configs/training/llc.yaml.
-Command-line flags only override that config. All inputs/logs go to /tmp;
-checkpoints stay in the upstream results directory. No ball/HLC training and no
+Command-line flags only override that config. Inputs go to /tmp; logs and run
+metadata go to log/<experiment>/; checkpoints stay in the upstream results
+directory. No ball/HLC training and no
 claim that candidates are physically accepted.
 """
 import argparse
@@ -76,12 +77,14 @@ def main():
     source=folder/'motions.yaml';source.write_text(yaml.safe_dump({'motions':motions},sort_keys=False))
     package=folder/'motions.pt';pack_dataset(source,package)
     experiment='football_ase_llc_'+str(time.time_ns())
+    log_folder=ROOT/'log'/experiment
+    log_folder.mkdir(parents=True,exist_ok=False)
     record={'experiment':experiment,'phase':'experimental_ASE_LLC','config':str(path.resolve()),
             'run':run,'motions':len(motions),'groups':groups,'dataset_weights':weights,
             'movement_procedural_fraction':procedural_fraction,'training_accepted':False,
-            'library':str(package),'log':str(folder/'training.log'),
+            'library':str(package),'log':str(log_folder/'training.log'),
             'checkpoint':str(ROOT/'third_party/ProtoMotions/results'/experiment/'last.ckpt')}
-    (folder/'run.json').write_text(json.dumps(record,indent=2)+'\n')
+    (log_folder/'run.json').write_text(json.dumps(record,indent=2)+'\n')
     print('TRAINING_START '+json.dumps(record),flush=True)
     if a.prepare_only:return
     env=dict(os.environ,FOOTBALL_TRAINING_CONFIG=str(path.resolve()))
@@ -89,10 +92,10 @@ def main():
          '--experiment-path',str(ROOT/'configs/training/ase.py'),'--experiment-name',experiment,
          '--motion-file',str(package),'--num-envs',str(num_envs),'--batch-size',str(batch_size),
          '--ngpu','1','--headless','--training-max-iterations',str(iterations)]
-    with (folder/'training.log').open('w') as log:
+    with (log_folder/'training.log').open('w') as log:
         result=subprocess.run(cmd,cwd=ROOT/'third_party/ProtoMotions',stdout=log,stderr=subprocess.STDOUT,env=env)
     record['exit_code']=result.returncode
-    (folder/'run.json').write_text(json.dumps(record,indent=2)+'\n')
+    (log_folder/'run.json').write_text(json.dumps(record,indent=2)+'\n')
     print('TRAINING_EXIT '+json.dumps(record),flush=True)
     raise SystemExit(result.returncode)
 

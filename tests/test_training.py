@@ -106,4 +106,33 @@ class ASEDatasetTests(unittest.TestCase):
         self.assertAlmostEqual(proc_weight,weights['Movement']*fraction)
 
 
+class ASELoggingTests(unittest.TestCase):
+    def test_logs_and_metadata_use_project_log_directory(self):
+        import tempfile
+        for exit_code in (0,1):
+            with self.subTest(exit_code=exit_code), tempfile.TemporaryDirectory() as folder:
+                root=Path(folder)
+                inputs=root/'inputs';inputs.mkdir()
+                with patch.object(train_ase,'ROOT',root), \
+                     patch.object(train_ase.tempfile,'mkdtemp',return_value=str(inputs)), \
+                     patch.object(train_ase,'dataset',return_value=([],{})), \
+                     patch.object(train_ase,'pack_dataset'), \
+                     patch.object(train_ase.time,'time_ns',return_value=123), \
+                     patch.object(train_ase.subprocess,'run',return_value=SimpleNamespace(returncode=exit_code)) as launch, \
+                     patch.object(sys,'argv',['train_ase.py','--iterations','2']), \
+                     patch('builtins.print'):
+                    with self.assertRaises(SystemExit) as result:
+                        train_ase.main()
+                self.assertEqual(result.exception.code,exit_code)
+                log_folder=root/'log'/'football_ase_llc_123'
+                record=json.loads((log_folder/'run.json').read_text())
+                self.assertEqual(record['log'],str(log_folder/'training.log'))
+                self.assertEqual(record['exit_code'],exit_code)
+                self.assertTrue((log_folder/'training.log').is_file())
+                self.assertEqual(Path(launch.call_args.kwargs['stdout'].name),log_folder/'training.log')
+                self.assertEqual(record['library'],str(inputs/'motions.pt'))
+                self.assertFalse((inputs/'run.json').exists())
+
+
+
 if __name__=='__main__':unittest.main()

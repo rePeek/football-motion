@@ -23,7 +23,13 @@ uv run --locked python tools/train_ase.py --config /tmp/other.yaml # 其它参�
 
 数据采样权重也在同一文件中；六类比例为移动55%、控球15%、传球10%、高传2.5%、射门7.5%、接停10%，移动内部autogen占30%。类别来自当前标签，未通过运动学初筛的动作不纳入。
 
-每次运行会重新打包当前选定的1004条候选，输入库和日志写到/tmp，checkpoint写到上游results下的独立实验目录，并在run.json中记录生效参数、数据分组和checkpoint路径。1000轮是实验预算，不是收敛或物理验收标准。
+每次运行会重新打包当前选定的1004条候选，输入库写到/tmp，训练日志和运行记录写到项目根目录的`log/<实验名>/training.log`和`log/<实验名>/run.json`，checkpoint写到上游results下的独立实验目录。run.json记录生效参数、数据分组和checkpoint路径；log/不纳入Git。1000轮是实验预算，不是收敛或物理验收标准。
+
+实时查看日志：
+
+```sh
+tail -f log/<实验名>/training.log
+```
 
 ## 直接调用上游入口
 
