@@ -8,7 +8,7 @@
 | NPZ→原生motion | `export_motion.py` |
 | 检查动作 | `check_motion.py` |
 | 原始GLB连续预览 | `review_raw_glb.py` |
-| ASE LLC实验训练 | `train_ase.py` |
+| ASE LLC实验训练 | `train_ase.py`（参数在`configs/training/llc.yaml`） |
 | 更新当前统计 | `report_motion_coverage.py` |
 
 ```sh
