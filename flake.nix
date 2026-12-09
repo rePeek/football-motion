@@ -18,6 +18,7 @@
             packages = with pkgs; [
               python311
               uv
+              just
               git
               git-lfs
               cmake
